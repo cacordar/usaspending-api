@@ -1,4 +1,4 @@
-black==24.10.0
+black==26.3.1
 click==8.1.7
 docker==7.0.0
 dredd-hooks==0.2.0
@@ -6,7 +6,7 @@ flake8==7.1.0
 importlib-metadata==8.5.0
 mock==5.1.*
 model-bakery==1.17.*
-pip==23.2.*
+pip==26.0.*
 pre-commit==3.6.2
 pyspark==3.5.0
 pytest==8.0.*
