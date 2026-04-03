@@ -18,7 +18,7 @@
     "drakov": "^1.0.4",
     "dredd": "^11.2.19",
     "fs-extra": "^6.0.0",
-    "micromatch": "^3.1.10",
+    "micromatch": "^4.0.8",
     "node-glob": "^1.2.0"
   }
 }
